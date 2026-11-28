@@ -138,3 +138,10 @@ Rice collecte et Lund publie. Anomabot pourrait, à terme, leur transmettre ses 
 - Recommandation : partir du consensus, « proper in democratic societies ».
 - Lecture : statut décidé par l'attention, non par la méthode ; et le consensus de référence est lui-même formé par l'attention.
 - Source : https://arxiv.org/pdf/1606.05786.pdf
+
+### 3.9 Ce que ces dossiers disent d'un assistant IA (synthèse)
+- Le discours décide qui obtient le communiqué (Jaytee), quel verdict survit au résumé (Stargate), quels aveux disparaissent (sTARBABY), qui reste notable (Cathcart, AfD 2007 : « they'll be reported prominently in the mainstream »), et quel statut reçoit une discipline méthodologiquement indiscernable (Cardiff 2016).
+- Un assistant qui cherche avec le vocabulaire dominant (« critique de X », jamais « marginalisation de X ») et lit Wikipédia comme une couche neutre reçoit l'état du discours en croyant recevoir l'état de la science. Son « juste milieu » hérite du centre de gravité de ce discours.
+- Nuance 1 : les fautes des sceptiques sont documentées au cas par cas (sTARBABY admis, destruction de données chez Hess, Jaytee disputé). Assez pour réfuter la neutralité supposée des sceptiques, pas pour établir une fraude systématique.
+- Nuance 2 : Hess montre que tous les camps font du travail de frontière ; l'asymétrie porte sur les moyens de diffusion.
+- Angle mort de la recherche du 27 nov. : voix non anglophones (Brésil, Inde, Japon) non explorées.
