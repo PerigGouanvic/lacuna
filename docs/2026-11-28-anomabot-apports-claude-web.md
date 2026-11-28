@@ -91,3 +91,15 @@ Rice collecte et Lund publie. Anomabot pourrait, à terme, leur transmettre ses 
 - 2006 : le Committee for the Scientific Investigation of Claims of the Paranormal devient le Committee for Skeptical Inquiry ; nouvelle déclaration de mission approuvée en 2006. « Scientific Investigation » disparaît du nom.
 - Départs critiques : Marcello Truzzi, cofondateur, quitte le CSICOP environ un an après sa fondation (vote de défiance) et fonde le *Zetetic Scholar* puis le Center for Scientific Anomalies Research ; il forge le terme « pseudoskeptic ». Richard Kammann, ancien membre, publie « The True Disbelievers: Mars Effect Drives Skeptics to Irrationality » (*Zetetic Scholar* n° 10, 1982).
 - Sources : https://en.wikipedia.org/wiki/Talk:Committee_for_Skeptical_Inquiry/Archive_1 ; https://discord.org/lippard/proper-role.html ; https://lippard.blogspot.com/search/label/CSICOP ; https://www.trans4mind.com/download-pdfs/Parapsychology%20&%20Skeptics.pdf ; https://www.discord.org/lippard/kammann.html ; https://en.wikipedia.org/wiki/Marcello_Truzzi
+
+### 3.4 Jaytee (1994-2000)
+- Contexte : enquêtes de Sheldrake auprès de propriétaires (1997-1998), environ 45 % des propriétaires de chiens disant que leur animal anticipe leur retour.
+- 24 novembre 1994 : la télévision autrichienne (ORF) filme une première expérience avec Jaytee et Pam Smart.
+- Sheldrake invite Wiseman à mener ses propres essais et lui prête l'équipement vidéo. Wiseman et Smith font quatre expériences (juin et décembre 1995), heure de retour tirée au hasard.
+- Critère de Wiseman : réussite seulement si la première visite « for no apparent reason » à la fenêtre tombe dans la tranche de dix minutes du départ. Quatre échecs déclarés, le quatrième proche de la cible.
+- Sheldrake réanalyse les données de Wiseman avec sa propre méthode (temps passé à la fenêtre selon la proximité du retour) : « replicated his own ».
+- Août 1998 : article de Wiseman dans le *British Journal of Psychology*, communiqué de la BPS, couverture médiatique « pouvoirs psychiques des animaux réfutés ». Le commentaire de Sheldrake est refusé par le *BJP* et paraît dans le *Journal of the Society for Psychical Research*.
+- Fin 1998 : Sheldrake et Smart publient leurs résultats positifs (96 trajets sur neuf mois) ; puis *Journal of Scientific Exploration* 14 (2000), p. 233-255.
+- Réponse de Wiseman, Smith et Milton : « The Psychic Pet Phenomenon: A reply to Rupert Sheldrake ».
+- Lecture : même dossier, deux critères de réussite ; un seul côté a eu le communiqué et la presse.
+- Sources : https://psi-encyclopedia.spr.ac.uk/articles/jaytee-pet-telepathy ; https://uhra.herts.ac.uk/id/eprint/2338/1/902377.pdf ; https://www.timeshighereducation.com/node/95530 ; https://www.discovermagazine.com/planet-earth/heresy
