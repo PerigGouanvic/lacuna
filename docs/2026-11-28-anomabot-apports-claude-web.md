@@ -63,3 +63,23 @@ Pendant la session, Claude (modèle puissant) a glissé dans une synthèse une r
 
 ### 2.6 Sortir de l'isolement
 Rice collecte et Lund publie. Anomabot pourrait, à terme, leur transmettre ses trouvailles plutôt que rester un outil isolé.
+
+## 3. Annexe : dossiers historiques (connus de Perig, détaillés le 28 nov. 2026)
+
+### 3.1 Stargate : Utts, Hyman et le rapport AIR (1995)
+- Programme de recherche fondamentale de vingt ans, environ 20 millions de dollars, financé par des agences de renseignement américaines (communiqué UC Davis).
+- Panel de l'AIR : Utts (statistique, UC Davis), Hyman (psychologie, Oregon, choisi pour représenter une position plus sceptique), deux chercheurs de l'AIR sans lien antérieur avec la parapsychologie.
+- Utts : tailles d'effet .385 pour les « viewers » expérimentés du SRI ; .164 pour les novices du SRI, contre .17 pour les novices du ganzfeld au PRL. Constance entre laboratoires et protocoles.
+- Hyman : résultats « far beyond what is expected by chance » ; désaccord sur l'interprétation : « Where Utts sees consistency and incontestable proof, I see inconsistency. »
+- Suite du dialogue : Wiseman et Milton (1999), réévaluation critique de la première expérience de la SAIC, *Journal of Parapsychology* 62(4). https://uhra.herts.ac.uk/handle/2299/2283
+- Verdict public retenu : opérationnel (pas d'usage justifié pour le renseignement), et non statistique.
+- Sources : https://www.ics.uci.edu/~jutts/air ; https://www.ics.uci.edu/~jutts/hyman.html ; https://www.ucdavis.edu/news/psychic-spying-research-produces-credible-evidence ; https://www.cia.gov/readingroom/print/304505
+
+### 3.2 sTARBABY (1981)
+- Objet : l'« effet Mars » de Michel Gauquelin (*L'Influence des astres*, 1955), corrélation entre l'éminence sportive et la position de Mars à la naissance.
+- Dennis Rawlins, membre du conseil exécutif du CSICOP, publie « sTARBABY » dans *FATE* (octobre 1981) : accusation de dissimulation.
+- Réponse de Philip Klass, « Crybaby », refusée par *FATE* ; Rawlins obtient une déclaration de six pages dans le *Skeptical Inquirer* (hiver 1981-82).
+- Jim Lippard (sceptique) : Kurtz et coll. ont mal utilisé et présenté les statistiques, écarté les championnes sans justification ; corrections publiées deux ans après « sTARBABY » ; avec la réévaluation d'Abell, Kurtz et Zelen (1983), le CSICOP a admis l'essentiel.
+- Gauquelin a lui-même accusé Rawlins de distorsion.
+- Collins et Pinch (1984) prennent l'effet Mars comme l'un de leurs deux cas d'étude.
+- Sources : https://www.discord.org/lippard/jjl-on-crybaby.txt ; https://newdualism.org/papers/D.Rawlins/Starbaby.html ; https://orca.cardiff.ac.uk/id/eprint/89559/
