@@ -121,3 +121,20 @@ Rice collecte et Lund publie. Anomabot pourrait, à terme, leur transmettre ses 
 - 2014 : Jimmy Wales répond à une pétition pro-médecines alternatives ; les sceptiques s'en félicitent.
 - Brian Martin (2021), *Journal of Science Communication* : compare Wikipédia et Britannica sur la fluoration, l'hypothèse OPV-sida et la vaccination. Wikipédia montre une « Skeptics sensibility » ; les critiques de l'orthodoxie y sont qualifiés de complotistes, étiquette « more stigmatising than descriptive », absente de Britannica. Conclusion : « aligned with the agenda of the Skeptics movement », ce qui « does not prove that Skeptics are shaping Wikipedia but is compatible with that possibility ».
 - Sources : https://en.wikipedia.org/wiki/Susan_Gerbic ; https://psi-encyclopedia.spr.ac.uk/articles/susan-gerbic/ ; https://www.wikipedia.org/wiki/Talk:Susan_Gerbic ; https://medium.com/@kattours/guerrilla-skeptics-on-wikipedia-gsow-was-founded-in-2010-by-susan-gerbic-who-was-also-a-founder-74226822a59 ; https://jcom.sissa.it/article/953/galley/1706/download
+
+### 3.7 TEDx 2013 : Sheldrake et Hancock
+- 12 janvier 2013, TEDx Whitechapel (thème : « Visions for Transition: Challenging existing paradigms and redefining values ») : Sheldrake, « The Science Delusion » ; Hancock, « The War on Consciousness ».
+- 14 mars 2013 : TED retire les deux conférences de la chaîne YouTube TEDx, sur avis d'un « Science Board » anonyme : « flagged as containing serious factual errors that undermine TED's commitment to good science ». Selon Craig Weiler (*Psi Wars*), pression de Jerry Coyne, PZ Myers et Kylie Sturgess.
+- Réponse de TED : « We're not censoring the talks. Instead we're placing them here, where they can be framed... »
+- Coyne : « A victory for real science over woo ». Défense publique par Chopra, Hameroff, Kafatos, Tanzi et Theise. Daniel Dennett aurait dit à Sheldrake que TED avait fait une erreur (*Tricycle*).
+- Suite : retrait de la licence de TEDxWestHollywood (idées n'ayant « failed to gain scientific acceptance »).
+- Sources : https://mediacommons.org/imr/2014/10/17/scientific-heresy-tedx ; https://blog.ted.com/open-for-discussion-graham-hancock-and-rupert-sheldrake/ ; https://realitysandwich.com/what-really-happened-at-ted/ ; https://tricycle.org/article/ban-rupert-sheldrakes-ted-talk
+
+### 3.8 Cardiff 2016 : l'écologie de la science des marges
+- Collins, Bartlett et Reyes-Galindo, « The Ecology of Fringe Science and its Bearing on Policy » (arXiv 1606.05786), financement ESRC (277 184 £).
+- Huit caractéristiques d'« intentions formatives » pour distinguer marge et courant dominant, plutôt que l'accusation d'irrationalité.
+- Parapsychologie universitaire : « indistinguishable from mainstream science in terms of the eight characteristics » ; ne s'en distingue qu'en ce qu'elle « has ceased to be a matter of concern to the mainstream », d'où « past its sell-by date » ; elle n'est pas oppositionnelle : « wants to add an extra dimension to existing science ».
+- Courant dominant défini par l'« essential tension » ; marges marquées par l'individualisme pathologique, l'opposition, l'intention révolutionnaire.
+- Recommandation : partir du consensus, « proper in democratic societies ».
+- Lecture : statut décidé par l'attention, non par la méthode ; et le consensus de référence est lui-même formé par l'attention.
+- Source : https://arxiv.org/pdf/1606.05786.pdf
